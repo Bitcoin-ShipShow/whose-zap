@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Whose Zap Board</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&display=swap">
+  <link rel="stylesheet" href="/style.css">
+  <link rel="icon" href="/brand/bimi-logo.svg">
+</head>
+<body class="board-page">
+  <div class="curtain left"></div><div class="curtain right"></div>
+  <header class="board-head">
+    <div class="head-left"><img class="head-boat" src="/brand/shipshow-boat.png" srcset="/brand/shipshow-boat.png 1x, /brand/shipshow-boat@2x.png 2x" alt="The Bitcoin Shipshow paper boat"><div class="marquee"><div class="brand" id="show-name"></div><div class="tagline" id="tagline"></div></div></div>
+    <div class="status"><div id="game"></div><div id="clock"></div><div id="phase"></div></div>
+    <div class="total-box"><small>Prize pool</small><div>⚡ <span id="total">0</span> <small>sats</small></div></div>
+  </header>
+  <section id="scoreboard" class="scoreboard board-sb" hidden></section>
+  <section id="prompt"></section>
+  <main id="stage"></main>
+  <footer class="board-foot">
+    <a class="join" id="join-foot" target="_blank" rel="noopener"><img id="qr" alt=""><div><div class="join-title">▶ Click to play</div><div id="url"></div></div></a>
+    <div id="standings"></div>
+    <div id="top-zapper"></div>
+  </footer>
+  <script type="module" src="/build/board.js"></script>
+</body>
+</html>

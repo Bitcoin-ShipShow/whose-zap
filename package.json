@@ -1,0 +1,39 @@
+{
+  "name": "whose-zap",
+  "version": "0.1.0",
+  "description": "Whose Zap Is It Anyway? An improv joke & meme contest on Nostr, voted with zaps",
+  "scripts": {
+    "build": "node build.mjs",
+    "start": "node build.mjs && tsx src/server/index.ts",
+    "demo": "node build.mjs && DEMO=1 tsx src/server/index.ts",
+    "dev": "node build.mjs --watch & tsx watch src/server/index.ts",
+    "test": "tsx --test test/*.test.ts",
+    "typecheck": "tsc -p .",
+    "test:ui": "node build.mjs && tsx test/ui-smoke.mjs && tsx test/ui-signer.mjs"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@getalby/bitcoin-connect": "^3.12.3",
+    "@getalby/lightning-tools": "^9.0.1",
+    "@getalby/sdk": "^8.0.3",
+    "express": "^5.2.1",
+    "nostr-tools": "^2.25.2",
+    "qrcode": "^1.5.4",
+    "ws": "^8.22.0"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^26.6.3",
+    "@types/pngjs": "^6.0.5",
+    "@types/qrcode": "^1.5.6",
+    "@types/ws": "^8.18.1",
+    "esbuild": "^0.28.2",
+    "jsqr": "^1.4.0",
+    "playwright": "^1.63.0",
+    "pngjs": "^7.0.0",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  },
+  "private": true,
+  "type": "module"
+}

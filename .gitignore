@@ -1,0 +1,8 @@
+node_modules/
+data/
+public/build/
+scratch/
+.env
+test-results/
+test-results/
+incoming/

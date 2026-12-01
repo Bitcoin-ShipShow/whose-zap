@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Whose Zap Host</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&display=swap">
+  <link rel="stylesheet" href="/style.css">
+  <link rel="icon" href="/brand/bimi-logo.svg">
+</head>
+<body class="host-page" data-auth="pending">
+  <header class="play-head"><div class="brand">⚓ Whose Zap · captain's bridge</div><button class="btn ghost small" id="logout-host">Lock</button></header>
+
+  <section class="card login-card" data-auth-show="no">
+    <h1>Host console</h1>
+    <p>Enter the host password (printed when the server starts, also in <code>data/host-token.txt</code>).</p>
+    <form id="login-form" class="row"><input id="host-pass" type="password" placeholder="Host password"><button class="btn primary">Unlock</button></form>
+  </section>
+
+  <main class="host-main" data-auth-show="yes">
+    <section class="card controls sticky">
+      <div class="host-status">
+        <div><small>Game</small><b id="h-game"></b></div>
+        <div><small>Phase</small><b id="h-phase"></b></div>
+        <div><small>Clock</small><b id="h-clock"></b></div>
+      </div>
+      <div class="buttons">
+        <button class="btn" id="c-skip">⏭ End this phase now</button>
+        <button class="btn" id="c-time">+15 seconds</button>
+        <button class="btn primary" id="c-finish">🏆 End show &amp; crown champion</button>
+        <button class="btn ghost" id="c-new">New show</button>
+      </div>
+      <div class="links" id="links"></div>
+    </section>
+
+    <section class="card">
+      <h2>👥 Players <small class="muted" id="cast-count"></small></h2>
+      <p class="small muted">🔑 Each player's winner password is shown here only. The winner tells you theirs privately; check it matches before you pay.</p>
+      <div id="cast"></div>
+    </section>
+    <div class="host-cols">
+      <section class="card">
+        <h2>Tonight's lineup</h2>
+        <div id="lineup"></div>
+        <div class="buttons"><span class="small muted">Add a game:</span><button class="btn small ghost" id="add-hat">🎩 Hat</button><button class="btn small ghost" id="add-prop">🎡 Prop</button><button class="btn small ghost" id="add-say">🗣️ Things You Can Say</button><button class="btn small ghost" id="add-worst">👎 World's Worst</button></div>
+      </section>
+      <section class="card">
+        <h2>Entries <small class="muted" id="entries-count"></small></h2>
+        <p class="muted small">Entries are public Nostr replies to the game note. Hiding one puts it on the show's mute list, so every page drops it.</p>
+        <div id="moderation"></div>
+        <div id="entries"></div>
+      </section>
+    </div>
+
+    <section class="card demo-only">
+      <h2>Demo tools <small class="muted" id="bots-count"></small></h2>
+      <p class="muted small">Demo mode: zaps are pretend. Bots suggest words, post entries and zap each other.</p>
+      <div class="buttons"><button class="btn" id="bots-add">Add 6 bots</button><button class="btn" id="bots-toggle">Let bots play</button></div>
+    </section>
+
+    <section class="card">
+      <h2>Settings</h2>
+      <form id="settings" class="settings">
+        <label>Show name <input name="name" maxlength="60"></label>
+        <label>Tagline <input name="tagline" maxlength="80"></label>
+        <label>Champion's title <input name="beltName" maxlength="80"></label>
+        <label>Champion's prize, besides the badge <input name="prize" maxlength="80" placeholder="5,000 sats"></label>
+        <label>Prize pool Lightning address (zaps to writers with no wallet go here) <input name="poolAddress" maxlength="200" placeholder="you@wallet.com"></label>
+        <label>Zap buttons (sats) <input name="zapAmounts" placeholder="21,100,500,1000"></label>
+        <div class="buttons wide"><button class="btn primary">Save settings</button></div>
+      </form>
+    </section>
+
+    <section class="card small" id="setup"></section>
+  </main>
+  <script type="module" src="/build/host.js"></script>
+</body>
+</html>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff2b0"/><stop offset=".45" stop-color="#f7b733"/><stop offset="1" stop-color="#b86e00"/>
+    </linearGradient>
+    <linearGradient id="leather" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3a2a1a"/><stop offset="1" stop-color="#14100b"/>
+    </linearGradient>
+    <radialGradient id="shine" cx=".35" cy=".3" r=".8">
+      <stop offset="0" stop-color="#fff" stop-opacity=".55"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="8" y="196" width="496" height="120" rx="30" fill="url(#leather)" stroke="#000" stroke-width="6"/>
+  <g fill="url(#gold)" stroke="#7a4a00" stroke-width="5">
+    <rect x="34" y="212" width="74" height="88" rx="14"/>
+    <rect x="404" y="212" width="74" height="88" rx="14"/>
+  </g>
+  <g fill="#7a4a00"><circle cx="71" cy="256" r="12"/><circle cx="441" cy="256" r="12"/></g>
+  <path d="M256 92 L372 142 L388 256 L372 370 L256 420 L140 370 L124 256 L140 142 Z" fill="url(#gold)" stroke="#7a4a00" stroke-width="8"/>
+  <path d="M256 124 L346 164 L358 256 L346 348 L256 388 L166 348 L154 256 L166 164 Z" fill="none" stroke="#fff6c8" stroke-width="4" opacity=".8"/>
+  <circle cx="256" cy="256" r="84" fill="#f7931a" stroke="#7a4a00" stroke-width="6"/>
+  <text x="256" y="292" text-anchor="middle" font-family="Arial Black, Arial, sans-serif" font-weight="900" font-size="110" fill="#fff" transform="rotate(-14 256 256)">₿</text>
+  <g fill="#7a4a00" font-family="Arial Black, Arial, sans-serif" font-weight="900" text-anchor="middle">
+    <text x="256" y="164" font-size="24">CHAMPION</text>
+    <text x="256" y="372" font-size="21">⚓ SHIP SHOW ⚓</text>
+  </g>
+  <path d="M256 92 L372 142 L388 256 L372 370 L256 420 L140 370 L124 256 L140 142 Z" fill="url(#shine)"/>
+</svg>

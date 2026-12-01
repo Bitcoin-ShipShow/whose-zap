@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <radialGradient id="patch" cx=".4" cy=".35" r=".75">
+      <stop offset="0" stop-color="#3b3f4a"/><stop offset=".6" stop-color="#15171c"/><stop offset="1" stop-color="#050607"/>
+    </radialGradient>
+  </defs>
+  <path d="M20 150 C 140 190, 200 210, 250 236" fill="none" stroke="#111" stroke-width="18" stroke-linecap="round"/>
+  <path d="M492 150 C 400 180, 350 205, 300 232" fill="none" stroke="#111" stroke-width="18" stroke-linecap="round"/>
+  <path d="M20 150 C 140 190, 200 210, 250 236" fill="none" stroke="#444" stroke-width="6" stroke-linecap="round"/>
+  <path d="M492 150 C 400 180, 350 205, 300 232" fill="none" stroke="#444" stroke-width="6" stroke-linecap="round"/>
+  <path d="M118 220 C 150 160, 360 150, 396 214 C 430 280, 360 400, 262 404 C 160 408, 84 300, 118 220 Z" fill="url(#patch)" stroke="#000" stroke-width="8"/>
+  <path d="M140 228 C 170 180, 346 172, 376 222" fill="none" stroke="#fff" stroke-opacity=".12" stroke-width="10" stroke-linecap="round"/>
+  <g fill="#f2efe6" transform="translate(258 282)">
+    <path d="M-44 -30 C -44 -76, 44 -76, 44 -30 C 44 -6, 30 4, 26 12 L 26 26 L -26 26 L -26 12 C -30 4, -44 -6, -44 -30 Z"/>
+    <circle cx="-17" cy="-30" r="12" fill="#111"/><circle cx="17" cy="-30" r="12" fill="#111"/>
+    <path d="M0 -14 L -7 0 L 7 0 Z" fill="#111"/>
+    <rect x="-18" y="12" width="6" height="14" fill="#111"/><rect x="-3" y="12" width="6" height="14" fill="#111"/><rect x="12" y="12" width="6" height="14" fill="#111"/>
+    <g stroke="#f2efe6" stroke-width="14" stroke-linecap="round">
+      <line x1="-70" y1="40" x2="70" y2="84"/><line x1="70" y1="40" x2="-70" y2="84"/>
+    </g>
+  </g>
+  <text x="256" y="470" text-anchor="middle" font-family="Arial Black, Arial, sans-serif" font-weight="900" font-size="34" fill="#f7931a">DREAD PIRATE ⚡</text>
+</svg>
